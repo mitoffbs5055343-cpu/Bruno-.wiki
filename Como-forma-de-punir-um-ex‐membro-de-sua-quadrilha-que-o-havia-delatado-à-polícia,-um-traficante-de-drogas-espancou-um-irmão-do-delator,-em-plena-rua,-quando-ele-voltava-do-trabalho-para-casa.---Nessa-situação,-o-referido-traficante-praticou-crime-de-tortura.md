@@ -1,0 +1,1 @@
+Welcome to the Bruno- wA questão tenta tenta relacionar com o conceito de Tortura Castigo, esta modalidade de Tortura não ocorre uma vez que trata-se de crime próprio (somente pode ser praticado por quem tem de guarda ou exerça autoridade sobre a vítima)iki!
